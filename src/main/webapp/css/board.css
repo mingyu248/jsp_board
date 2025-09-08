@@ -1,0 +1,291 @@
+@charset "UTF-8";
+
+
+
+/* 리스트 */
+.right {
+	display: block;
+	text-align: right;
+}
+
+.search-div {
+	width: 70%;
+	margin: 50px auto 0;
+	text-align: center;
+}
+
+.search-input{
+	width: 500px;
+}
+
+table {
+	width: 70%;
+	margin: 50px auto;
+	border-spacing: 0;
+}
+
+th {
+	border-top: 1px solid gray;
+	border-bottom: 2px solid gray;
+	border-right: 1px solid gray;
+}
+
+th:nth-child(1) {
+	border-left: 1px solid gray;
+}
+
+td {
+	border-bottom: 1px solid gray;
+	border-right: 1px solid gray;
+}
+
+td:nth-child(1) {
+	border-left: 1px solid gray;
+	text-align: center;
+	width: 10%;
+}
+td:nth-child(2) {
+	width: 43%;
+}
+td:nth-child(3) {
+	text-align: center;
+	width: 15%;
+}
+td:nth-child(4) {
+	text-align: center;
+	width: 12%;
+}
+td:nth-child(5) {
+	text-align: center;
+	width: 10%;
+}
+td:nth-child(6) {
+	text-align: center;
+	width: 10%;
+}
+
+.btn1-div {
+	width: 70%;
+	margin: 0px auto;
+	text-align: right;
+}
+
+
+/* 상세페이지 */
+.button-div {
+	
+	width: 70%;
+	margin: 20px auto;
+}
+
+
+.title-div {
+	width: 70%;
+	border: 1px solid gray;
+	margin: 0 auto;
+	font-size: 0;
+}
+
+.content-div {
+	width: 70%;
+	border: 1px solid gray;
+	margin: 0 auto;
+	padding: 20px 20px;
+	box-sizing: border-box;
+	min-height: 400px;
+}
+
+.title {
+	display: inline-block; 
+	width: 65%;
+	height: 50px;
+	font-size: 30px;
+	font-weight: bold;
+	vertical-align: top; 
+	border-right: 1px solid gray;
+	box-sizing: border-box;
+	padding: 0 0 0 20px;
+}
+
+.writer {
+	display: inline-block; 
+	width: 10%;
+	height: 50px;
+	font-size: 10px;
+	font-weight: bold;
+	color: gray;
+	vertical-align: top; 
+	border-right: 1px solid gray;
+	box-sizing: border-box;
+	text-align: center;
+	line-height: 50px;
+}
+
+.view {
+	display: inline-block; 
+	width: 10%;
+	height: 50px;
+	font-size: 10px;
+	font-weight: bold;
+	color: gray;
+	vertical-align: top; 
+	border-right: 1px solid gray;
+	box-sizing: border-box;
+	text-align: center;
+	line-height: 50px;
+}
+
+.regdate {
+	display: inline-block; 
+	width: 15%;
+	height: 50px;
+	font-size: 12px;
+	font-weight: bold;
+	color: gray;
+	vertical-align: top; 
+	border-right: 1px solid gray;
+	box-sizing: border-box;
+	text-align: center;
+	line-height: 50px;
+}
+
+
+/* 댓글 */
+.center {
+	text-align: center;
+}
+.comment-div {
+	width: 70%;
+	margin: 30px auto 10px;
+	font-size: 0;
+}
+.comment-input {
+	height: 30px;
+	width: 95%;
+	vertical-align: top; 
+}
+.comment-button {
+	height: 30px;
+	width: 5%;
+	vertical-align: top; 
+}
+.comment-ul {
+	font-size: 0;
+	list-style: none;
+	padding: 0 0 0 0;
+	margin: 0 0 0 0;
+}
+.comment-li {
+	padding: 0 0 0 0;
+	margin: 0 0 0 0;
+	list-style: none;
+	height: 35px;
+	border-bottom: 1px solid gray;
+}
+.comment-li:nth-child(1) {
+	border-top: 1px solid gray;
+}
+.comment-writer {
+	font-size: 15px;
+	vertical-align: top; 
+	box-sizing: border-box;
+	display: inline-block; 
+	width: 10%;
+	line-height: 35px;
+}
+.comment-content {
+	font-size: 15px;
+	vertical-align: top; 
+	box-sizing: border-box;
+	display: inline-block; 
+	width: 70%;
+	line-height: 35px;
+}
+.comment-regdate {
+	font-size: 15px;
+	vertical-align: top; 
+	box-sizing: border-box;
+	display: inline-block; 
+	width: 20%;
+	line-height: 35px;
+	text-align: right;
+}
+
+
+/* 페이징 */
+.paging-ul {
+	padding: 0 0;
+	list-style: none;
+	text-align: center;
+	display: flex;
+	column-gap: 20px;
+	width: fit-content; 
+	margin: 10px auto;
+}
+
+.paging-li {
+	list-style: none;
+}
+
+.page-info {
+	text-align: center;
+	font-size: 12px;
+	color: gray;
+}
+
+.deco-none {
+	text-decoration: none;
+}
+
+
+
+/* 회원가입 */
+
+.regist-text {
+	display: block;
+	margin: 30px auto;
+	text-align: center;
+	font-size: 30px;
+	font-weight: bold;
+}
+.regist-div {
+	width: 70%;
+	margin: 0 auto;
+	text-align: center;
+}
+.regist-label {
+	display: inline-block;
+	width: 70px;
+}
+.regist-input {
+	
+	width: 500px;
+}
+.regist-button {
+	margin: 10px 0;
+	text-align: center;
+}
+
+/* 글 작성 */
+
+.board-text {
+	display: block;
+	margin: 30px auto;
+	text-align: center;
+	font-size: 30px;
+	font-weight: bold;
+}
+.board-regist-input{
+	width: 500px;
+	height: 200px;
+}
+
+.delete-div {
+	display: inline-block;
+}
+
+
+
+
+
+
